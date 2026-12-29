@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `tilttek/writing-goals` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.3.0-alpha - 2026-12-29
+
+### Added
+
+- `Unit::Chapters`, `Unit::Scenes`, `Unit::Lines` and `Unit::Minutes`, beside the words and the pages: an author who
+  revises moves toward a goal while the words of the manuscript go down. A `match` on every `Unit` takes the four new
+  cases.
+
+### Changed
+
+- The refusal of a day to come, or before the goal's first day, speaks of a count, no longer of words.
+- The development requirements name `phil/bench`, which runs the benchmarks.
 
 ## 0.2.0-alpha - 2026-11-14
 
